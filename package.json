@@ -1,0 +1,58 @@
+{
+  "name": "dsh-checklist",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A shared human to-do checklist for DeepSeek Harness: a global list, workspace and session views, optional due dates and three priority levels. Tick a task and the agent can continue in the source session.",
+  "license": "MIT",
+  "author": "LYC12138LYC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LYC12138LYC/dsh-checklist.git"
+  },
+  "homepage": "https://github.com/LYC12138LYC/dsh-checklist#readme",
+  "bugs": {
+    "url": "https://github.com/LYC12138LYC/dsh-checklist/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "checklist",
+    "todo",
+    "human-in-the-loop"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

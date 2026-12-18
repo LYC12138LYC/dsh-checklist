@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Checklist">
+  <defs>
+    <linearGradient id="dshcl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1e40af"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#dshcl-bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="15.5" y="16.5" width="10" height="10" rx="3"/>
+    <path d="M18.2 21.4l2.4 2.5 4.1-4.7"/>
+    <rect x="15.5" y="28.5" width="10" height="10" rx="3"/>
+    <path d="M18.2 33.4l2.4 2.5 4.1-4.7"/>
+    <rect x="15.5" y="40.5" width="10" height="10" rx="3"/>
+    <path d="M18.2 45.4l2.4 2.5 4.1-4.7"/>
+  </g>
+  <g fill="#ffffff">
+    <rect x="31" y="19" width="17" height="5" rx="2.5"/>
+    <rect x="31" y="31" width="17" height="5" rx="2.5" fill-opacity=".92"/>
+    <rect x="31" y="43" width="17" height="5" rx="2.5" fill-opacity=".84"/>
+  </g>
+</svg>

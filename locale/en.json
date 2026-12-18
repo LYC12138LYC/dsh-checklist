@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Checklist",
+    "description": "A shared to-do checklist for the human: one task store with global, workspace and session views, optional due dates and three priority levels. The agent can add tasks but only you can tick them; ticking can wake the agent to continue in the source session.",
+    "detail": "docs/DETAIL.md"
+  }
+}
